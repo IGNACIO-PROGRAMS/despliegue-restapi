@@ -35,7 +35,7 @@ export const postEmployees = async (req, res) => { //CREATE
             salary,
             });
 
-        //res.send("post de empleados");
+        //res.send("post de empleado exitoso.");
     } catch (error) {
         return res.status(500).json({message: 'Algo fue mal.'})
     }    

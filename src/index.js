@@ -2,7 +2,8 @@
 // const express = require('express'); // Forma antigua de importar los modulos de express
 import express from 'express'; //Para que funcione hay que ir al package.json y añadir "type": "module",
 // import {pool} from './db.js'; como lo de ping lo pasa a routes index esto se pasa alli tambien.
-import employeesRoutes from './routes/employees.routes.js';
+//import employeesRoutes from './routes/employees.routes.js'; //COMENTAMOS LA V0 que usaba la base de empleados
+import productosRoutes from './routes/productos.routes.js'; //AÑADIMOS PRODUCTOS DE MI DB TIENDA
 import indexRoutes from './routes/index.routes.js';
 
 import {PORT} from './config.js';
@@ -33,7 +34,7 @@ app.put('/employees', (req, res) => res.send("put de empleados"));
 app.delete('/employees', (req, res) => res.send("delete de empleados"));*/
 
 app.use(indexRoutes);
-app.use('/api/',employeesRoutes);
+app.use('/api/',productosRoutes);
 
 /*Aqui crea una funcion middleware con req res y next para cuando pongamos una ruta que no existe personalizar la salida*/
 app.use((req, res, next) => {
