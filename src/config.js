@@ -1,0 +1,18 @@
+import {config} from 'dotenv'
+
+config ()
+
+export const PORT = process.env.PORT || 3000
+export const DB_USER = process.env.DB_USER || 'root'
+export const DB_PASSWORD = process.env.DB_PASSWORD || 'root'
+export const DB_HOST = process.env.DB_HOST || 'mysql'
+export const DB_PORT = process.env.DB_PORT || 3306
+export const DB_DATABASE = process.env.DB_DATABASE || 'companydb'
+
+/* Como es habitual en el video despues de poner todo esto luego no lo usa
+console.log(process.env.PORT)
+console.log(process.env.DB_HOST)
+console.log(process.env.DB_PORT)
+console.log(process.env.DB_USER)
+console.log(process.env.DB_PASSWORD)
+console.log(process.env.DB_DATABASE)*/
